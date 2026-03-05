@@ -1,0 +1,517 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wings Coaching Classes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true">
+      <div class="shadow-layer shadow-a"></div>
+      <div class="shadow-layer shadow-b"></div>
+      <div class="shadow-layer shadow-c"></div>
+      <div class="grain"></div>
+      <div class="vignette"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-nav">
+        <a href="#home" class="brand">Wings Coaching</a>
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about-highlight">About</a>
+          <a href="#courses-fees">Courses</a>
+          <a href="#contact-us">Contact</a>
+        </nav>
+        <a href="#admission" class="btn nav-demo">Book Demo</a>
+        <button class="menu-toggle" id="menuToggle" aria-controls="mobileMenu" aria-expanded="false">
+          Menu <span aria-hidden="true">+</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu-shell" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-overlay" data-close-menu></div>
+      <aside class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <button class="mobile-menu-close" id="menuClose">
+          Close <span aria-hidden="true">×</span>
+        </button>
+        <nav class="mobile-menu-links" aria-label="Mobile primary">
+          <a href="#home" class="mobile-menu-link" style="--stagger: 0">
+            <span>Home</span><em>01</em>
+          </a>
+          <a href="#about-highlight" class="mobile-menu-link" style="--stagger: 1">
+            <span>About</span><em>02</em>
+          </a>
+          <a href="#courses-fees" class="mobile-menu-link" style="--stagger: 2">
+            <span>Courses</span><em>03</em>
+          </a>
+          <a href="#contact-us" class="mobile-menu-link" style="--stagger: 3">
+            <span>Contact</span><em>04</em>
+          </a>
+        </nav>
+      </aside>
+    </div>
+
+    <main id="home" class="hero">
+      <p class="hero-tag">Admissions Open 2026-27</p>
+      <h1 id="split-title">Wings Coaching Classes</h1>
+      <p class="hero-subtitle">Quality Teaching • Personal Attention • Better Results</p>
+      <div class="hero-actions">
+        <a href="#admission" class="btn btn-primary">Book Free Demo</a>
+        <a href="#courses-fees" class="btn btn-ghost">View Courses</a>
+      </div>
+    </main>
+
+    <section class="faculty-highlight" id="about-highlight" aria-label="About Wings Coaching">
+      <div class="faculty-media">
+        <img
+          src="./aklhaq.,webp.png"
+          alt="Mohd. Akhlaque Sir at Wings Coaching"
+          loading="lazy"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80';"
+        />
+        <div class="faculty-badge">
+          <p>Director & Lead Mentor</p>
+          <h3>Mohd. Akhlaque Sir</h3>
+        </div>
+      </div>
+      <div class="faculty-content">
+        <p class="faculty-kicker">About Sir</p>
+        <h2 class="faculty-title">Guided by Mohd. Akhlaque Sir</h2>
+        <p class="faculty-copy">
+          Mohd. Akhlaque Sir Wings Coaching ke academic director hain. Unki teaching approach
+          concept clarity, regular practice aur exam temperament pe based hai, jisse students ko
+          Maths aur Physics dono me strong foundation milti hai.
+        </p>
+        <div class="faculty-grid">
+          <article class="faculty-item">
+            <h3>Speciality</h3>
+            <p>Maths and Physics focused mentoring</p>
+          </article>
+          <article class="faculty-item">
+            <h3>Teaching Method</h3>
+            <p>Topic-wise concept build-up + weekly test analysis</p>
+          </article>
+          <article class="faculty-item">
+            <h3>Student Support</h3>
+            <p>Personal doubt support and parent progress feedback</p>
+          </article>
+        </div>
+        <p class="faculty-note">
+          Faculty team me Sourav Sir (Physics), Akhlaq Sir (Chemistry) aur all-subject support
+          staff bhi available hai.
+        </p>
+        <div class="faculty-actions">
+          <a href="#admission" class="btn btn-primary">Book Demo With Sir</a>
+          <a href="tel:+919876543210" class="btn btn-ghost">Talk To Counselor</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="program-spotlight" aria-label="Signature coaching program">
+      <div class="program-left">
+        <p class="program-chip">Signature Program</p>
+        <h2 class="program-heading">Wings Rank Builder Program</h2>
+        <p class="program-lead">
+          Complete roadmap to boost your board + entrance performance with structured lectures,
+          guided practice, and exam-ready strategy.
+        </p>
+        <ul class="program-points">
+          <li>
+            <strong>Maths and Physics mastery classes</strong>
+            <span>Topic-by-topic concept sessions with weekly problem marathons.</span>
+          </li>
+          <li>
+            <strong>Chemistry fundamentals to advanced problem solving</strong>
+            <span>Reaction logic + numerical strategy + scoring template sheets.</span>
+          </li>
+          <li>
+            <strong>Test analysis and personalized correction plan</strong>
+            <span>Every test ke baad weak topics ke liye targeted improvement sheet.</span>
+          </li>
+          <li>
+            <strong>Daily doubt desk + monthly parent update</strong>
+            <span>Consistent tracking so progress visible and measurable rahe.</span>
+          </li>
+        </ul>
+        <div class="program-actions">
+          <a href="#admission" class="btn btn-primary">Enroll In Program</a>
+          <a href="tel:+919876543210" class="btn btn-ghost">Schedule A Call</a>
+        </div>
+      </div>
+
+      <aside class="program-right">
+        <div class="program-card">
+          <header class="program-card-head">
+            <div class="program-icon" aria-hidden="true">★</div>
+            <div>
+              <h3>What’s Included</h3>
+              <p>Everything you need to score confidently</p>
+            </div>
+          </header>
+          <ul class="program-includes">
+            <li>Complete module-wise study plan</li>
+            <li>Class notes, practice sheets, and revision booklets</li>
+            <li>DPP + mock test series with discussion</li>
+            <li>Time management and exam temperament sessions</li>
+            <li>Admission guidance and subject selection counselling</li>
+            <li>Mentor support till final examination</li>
+          </ul>
+          <blockquote class="program-quote">
+            “In 6 months, my score jumped from average to top-rank range because of consistent
+            test analysis and right mentorship.”
+            <cite>- Wings Student</cite>
+          </blockquote>
+        </div>
+      </aside>
+    </section>
+
+    <section class="courses-fees" id="courses-fees" aria-label="Courses and fee structure">
+      <div class="section-head">
+        <p class="section-kicker">Courses + Fees</p>
+        <h2 class="section-title">Batch Plans For Every Class Level</h2>
+        <p class="section-copy">
+          Flexible monthly and quarterly plans available. Final fee depends on selected batch
+          timing, test series module, and study material package.
+        </p>
+      </div>
+      <div class="table-wrap">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>Program</th>
+              <th>Subjects</th>
+              <th>Duration</th>
+              <th>Batch Timing</th>
+              <th>Fee Range</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Class 8-10 Foundation</td>
+              <td>Maths + Science</td>
+              <td>10 Months</td>
+              <td>Morning / Evening</td>
+              <td>Rs. 2200 - 3000 / month</td>
+            </tr>
+            <tr>
+              <td>Class 11-12 Boards</td>
+              <td>PCM / PCB</td>
+              <td>12 Months</td>
+              <td>Evening Prime Batch</td>
+              <td>Rs. 2800 - 4200 / month</td>
+            </tr>
+            <tr>
+              <td>Board + Entrance Integrated</td>
+              <td>Maths, Physics, Chemistry</td>
+              <td>12-14 Months</td>
+              <td>Hybrid + Test Weekend</td>
+              <td>Rs. 3500 - 5500 / month</td>
+            </tr>
+            <tr>
+              <td>Crash Course</td>
+              <td>Target Subject Modules</td>
+              <td>3 Months</td>
+              <td>Morning Fast Track</td>
+              <td>Rs. 9000 - 18000 total</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">
+        Scholarship and sibling discounts available after counselling round.
+      </p>
+    </section>
+
+    <section class="stack-zone" aria-label="Wings Coaching information sections">
+      <div class="stack-intro">
+        <p class="stack-intro-kicker">Learning Journey</p>
+        <h2 class="stack-intro-title">3-Step Progress System + 1 Admission Action</h2>
+        <p class="stack-intro-copy">
+          Neeche har section scroll ke saath stack hota hai, exactly roadmap style me, so students
+          aur parents ko complete process ek flow me samajh aaye.
+        </p>
+      </div>
+
+      <article class="stack-card stack-card-about" id="about" data-step="01">
+        <div>
+          <p class="stack-kicker">01 • Why Wings</p>
+          <h2 class="stack-title">Focused Teaching With Personal Attention</h2>
+          <p class="stack-copy">
+            Har student ke level ko track karke personalized plan banaya jata hai, isliye concept
+            clarity aur score dono improve hote hain.
+          </p>
+          <ul class="stack-list">
+            <li>Small batch size for better teacher interaction</li>
+            <li>Daily revision drills and weekly performance tracking</li>
+            <li>Regular parent updates and progress discussion</li>
+          </ul>
+        </div>
+        <div class="stack-side">
+          <div class="metric-grid">
+            <div class="metric">
+              <strong>10+ Years</strong>
+              <span>Academic mentoring experience</span>
+            </div>
+            <div class="metric">
+              <strong>5000+</strong>
+              <span>Students taught successfully</span>
+            </div>
+            <div class="metric">
+              <strong>1:1</strong>
+              <span>Doubt support every week</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stack-card stack-card-courses" id="courses" data-step="02">
+        <div>
+          <p class="stack-kicker">02 • Courses</p>
+          <h2 class="stack-title">Class-wise & Exam-wise Structured Batches</h2>
+          <p class="stack-copy">
+            Foundation se competitive level tak clear curriculum + test pattern based preparation.
+          </p>
+          <ul class="stack-list">
+            <li>Class 8-10 Foundation (Maths + Science)</li>
+            <li>Class 11-12 Board + Entrance integrated prep</li>
+            <li>Crash courses, revision batches, and test-series modules</li>
+          </ul>
+        </div>
+        <div class="stack-side">
+          <div class="metric-grid">
+            <div class="metric">
+              <strong>Morning</strong>
+              <span>6:30 AM - 9:30 AM</span>
+            </div>
+            <div class="metric">
+              <strong>Evening</strong>
+              <span>4:00 PM - 8:30 PM</span>
+            </div>
+            <div class="metric">
+              <strong>Weekend</strong>
+              <span>Mock tests + strategy sessions</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stack-card stack-card-results" id="results" data-step="03">
+        <div>
+          <p class="stack-kicker">03 • Results</p>
+          <h2 class="stack-title">Consistent Rank Improvements & Board Performance</h2>
+          <p class="stack-copy">
+            Test analytics aur targeted mentoring se weak topics pe immediate improvement action.
+          </p>
+          <ul class="stack-list">
+            <li>Monthly rank chart with topic-wise analysis</li>
+            <li>Topper strategy sessions and exam temperament coaching</li>
+            <li>Answer writing, speed, and accuracy improvement drills</li>
+          </ul>
+        </div>
+        <div class="stack-side">
+          <div class="metric-grid">
+            <div class="metric">
+              <strong>94%+</strong>
+              <span>Average board performers in top batch</span>
+            </div>
+            <div class="metric">
+              <strong>Weekly</strong>
+              <span>Full-length mock test cycle</span>
+            </div>
+            <div class="metric">
+              <strong>Daily</strong>
+              <span>Doubt clearing + correction desk</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stack-card stack-card-admission" id="contact" data-step="04">
+        <span id="admission" class="scroll-anchor" aria-hidden="true"></span>
+        <div>
+          <p class="stack-kicker">04 • Admission</p>
+          <h2 class="stack-title">Book Demo Class & Start Your Batch</h2>
+          <p class="stack-copy">
+            Demo ke baad batch recommendation aur study roadmap immediately share kiya jata hai.
+          </p>
+          <ul class="stack-list">
+            <li>Address: Main Road, Near City Square, Your City</li>
+            <li>Phone: +91 98765 43210</li>
+            <li>Timing: Monday - Saturday, 7:00 AM - 8:30 PM</li>
+          </ul>
+        </div>
+        <div class="stack-side">
+          <div class="stack-cta">
+            <a href="tel:+919876543210" class="btn btn-primary">Call Now</a>
+            <a href="https://wa.me/919876543210" class="btn btn-ghost">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="demo-booking" id="demo-booking" aria-label="Book free demo class">
+      <div class="demo-copy">
+        <p class="section-kicker">Book Demo</p>
+        <h2 class="section-title">Schedule A Free Demo Class</h2>
+        <p class="section-copy">
+          Form submit karo, hamari counselling team 24 hours ke andar call karke preferred batch
+          aur subject discuss karegi.
+        </p>
+        <ul class="demo-points">
+          <li>Free class-level assessment</li>
+          <li>Batch recommendation by faculty</li>
+          <li>Personalized study roadmap after demo</li>
+        </ul>
+      </div>
+      <form class="demo-form" id="demoForm">
+        <label>
+          Student Name
+          <input type="text" name="name" placeholder="Enter full name" required />
+        </label>
+        <label>
+          Class
+          <select name="class" required>
+            <option value="">Select class</option>
+            <option>Class 8</option>
+            <option>Class 9</option>
+            <option>Class 10</option>
+            <option>Class 11</option>
+            <option>Class 12</option>
+            <option>Dropper / Repeater</option>
+          </select>
+        </label>
+        <label>
+          Preferred Subject
+          <select name="subject" required>
+            <option value="">Select subject</option>
+            <option>Maths</option>
+            <option>Physics</option>
+            <option>Chemistry</option>
+            <option>Science Combo</option>
+          </select>
+        </label>
+        <label>
+          Phone Number
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required />
+        </label>
+        <button type="submit" class="btn btn-primary">Request Demo Call</button>
+        <p class="form-status" id="demoFormStatus" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="daily-updates" id="updates" aria-label="Daily updates and notices">
+      <div class="section-head">
+        <p class="section-kicker">Daily Updates</p>
+        <h2 class="section-title">Latest Notice Board</h2>
+      </div>
+      <div class="updates-grid">
+        <article class="update-card">
+          <p class="update-date">05 Mar 2026</p>
+          <h3>Class 10 Maths Test Series Round-2</h3>
+          <p>Chapter: Trigonometry + Heights & Distances. Reporting time 6:45 AM.</p>
+        </article>
+        <article class="update-card">
+          <p class="update-date">07 Mar 2026</p>
+          <h3>Parent Progress Meeting</h3>
+          <p>Class 11 and 12 batches ke parents ke liye monthly feedback session at 5:30 PM.</p>
+        </article>
+        <article class="update-card">
+          <p class="update-date">10 Mar 2026</p>
+          <h3>New Evening Batch Starts</h3>
+          <p>Foundation batch (Class 9) admissions open for limited seats.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-label="Frequently asked questions">
+      <div class="section-head">
+        <p class="section-kicker">FAQ</p>
+        <h2 class="section-title">Common Questions By Parents & Students</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Demo class free hai?</summary>
+          <p>Haan, first counselling + demo class completely free hai.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Batch size kitna hota hai?</summary>
+          <p>Regular academic batch 25-40 students ke range me rakha jata hai for better attention.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Fee monthly pay kar sakte hain?</summary>
+          <p>Haan, monthly aur quarterly dono payment plans available hain.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Doubt support kaise milta hai?</summary>
+          <p>Daily doubt desk aur weekend dedicated correction session available hota hai.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact-map" id="contact-us" aria-label="Location and contact details">
+      <div class="map-card">
+        <iframe
+          title="Wings Coaching Location"
+          src="https://www.google.com/maps?q=Wings%20Coaching%20Classes&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      <div class="contact-card">
+        <p class="section-kicker">Contact Us</p>
+        <h2 class="section-title">Visit Campus Or Call Now</h2>
+        <ul class="contact-list">
+          <li><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li>
+            <strong>WhatsApp:</strong>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+          </li>
+          <li><strong>Address:</strong> Main Road, Near City Square, Your City</li>
+          <li><strong>Timing:</strong> Monday - Saturday, 7:00 AM - 8:30 PM</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>Wings Coaching Classes</h3>
+          <p>
+            Concept clarity, regular assessment, and result-driven mentoring for board and entrance
+            aspirants.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about-highlight">About</a></li>
+            <li><a href="#courses-fees">Courses & Fees</a></li>
+            <li><a href="#demo-booking">Book Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Important</h4>
+          <ul>
+            <li><a href="#updates">Daily Updates</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact-us">Contact</a></li>
+            <li><a href="#admission">Admissions</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Wings Coaching Classes. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
